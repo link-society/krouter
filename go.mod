@@ -11,7 +11,7 @@ require (
 	github.com/hashicorp/hcl/v2 v2.25.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/russellhaering/goxmldsig v1.6.1
-	github.com/vladopajic/go-actor v1.2.0
+	github.com/vladopajic/go-actor v1.2.1
 	go.uber.org/fx v1.24.0
 	k8s.io/api v0.37.3
 	k8s.io/apiextensions-apiserver v0.37.3
