@@ -3,7 +3,7 @@ module github.com/link-society/krouter/tests/mocks
 go 1.27.0
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	google.golang.org/grpc v1.85.0
 	google.golang.org/grpc/examples v0.0.0-20260722162835-25387aabbf68
 )
